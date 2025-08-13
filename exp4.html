@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cisco</title>
+        <style>
+            .logo {
+                font-size: 22px;
+                font-weight: bold;
+                color: #444;
+            }
+            body {
+                background: #f7f9fc;
+                color: #333;
+            }
+            li{
+                float: right;
+            }
+            .navbar{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background: white;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                list-style-type: none;
+            }
+            .navbar ul li a{text-decoration: none;}
+            .navbar ul li{list-style-type: none;}
+            .navbar ul li {padding: 20px;}
+            input[type=text] {
+                 width: 25%;
+                 padding: 12px 20px;
+                 margin: 8px 0;
+                 box-sizing: border-box;
+                 border: 2px solid red;
+                 border-radius: 4px;
+            }
+            .container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 60px 30px;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+            /* Invitation Section */
+    .invitation {
+      max-width: 500px;
+      padding: 30px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .invitation h1 {
+      color: #222;
+      margin-bottom: 15px;
+    }
+
+    .invitation p {
+      font-size: 16px;
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .invitation img {
+      width: 100%;
+      max-width: 300px;
+      margin-bottom: 20px;
+    }
+
+    /* RSVP Form */
+    .rsvp-form {
+      max-width: 400px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .rsvp-form h2 {
+      margin-bottom: 20px;
+      color: #222;
+      text-align: center;
+    }
+
+    .rsvp-form label {
+      display: block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .rsvp-form input,
+    .rsvp-form select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .rsvp-form button {
+      margin-top: 25px;
+      width: 100%;
+      background: hsl(124, 59%, 50%);
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+
+    .rsvp-form button:hover {
+      background: #e65c00;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+           
+    
+        </style>  
+    </head>
+    <body>
+        <header>
+            <div class="navbar">
+                <div class="logo"> Eventify </div>
+                <ul>
+                    <li><a class="active" href="#">Contact us</a></li>   
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Home</a></li>
+                </ul>  
+            </div>    
+        </header>   
+         <!-- Main Content -->
+  <main class="container">
+    <!-- Event Invitation -->
+    <section class="invitation">
+      <h1>You’re Invited!</h1>
+      <img src="https://cdn-icons-png.flaticon.com/512/3456/3456381.png" alt="Event">
+      <p>Join us for an evening of celebration, music, and memories at our annual gala night.</p>
+      <p><strong>Date:</strong> August 25, 2025<br>
+         <strong>Time:</strong> 6:00 PM onwards<br>
+         <strong>Venue:</strong> Grand Palace Hall, City Center</p>
+    </section>
+
+    <!-- RSVP Form -->
+    <section class="rsvp-form">
+      <h2>RSVP Now</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="example@mail.com" required>
+
+        <label for="guests">No. of Guests</label>
+        <select id="guests">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4+</option>
+        </select>
+
+        <button type="submit">Confirm Attendance</button>
+      </form>
+    </section>
+  </main>
+  
+  </body>
+</html>
+        
+
+       
